@@ -1,0 +1,93 @@
+:root {
+  --bg: #f5efe6;
+  --surface: rgba(255, 253, 248, 0.92);
+  --surface-muted: #f3ece2;
+  --text-strong: #18212e;
+  --text-soft: #5d6775;
+  --text-muted: #8b93a0;
+  --border: rgba(24, 33, 46, 0.08);
+  --border-strong: rgba(24, 33, 46, 0.14);
+  --accent: #c2782a;
+  --accent-strong: #9f4d18;
+  --shadow-soft: 0 22px 55px rgba(73, 53, 25, 0.1);
+
+  --sans: "Aptos", "Trebuchet MS", "Segoe UI", sans-serif;
+  --heading: "Georgia", "Times New Roman", serif;
+
+  font: 17px/1.5 var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text-strong);
+  background:
+    radial-gradient(circle at top, rgba(194, 120, 42, 0.12), transparent 28%),
+    linear-gradient(180deg, #f8f3eb 0%, #f4ede2 100%);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  color: var(--text-strong);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4.8rem);
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+p {
+  margin: 0;
+}
+
+a,
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+input {
+  transition:
+    box-shadow 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 2px solid rgba(194, 120, 42, 0.35);
+  outline-offset: 3px;
+}
+
+@media (max-width: 960px) {
+  :root {
+    font-size: 16px;
+  }
+}
